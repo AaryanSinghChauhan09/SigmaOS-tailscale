@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-tailscale"
+kind = "component"
+version = "0.1.0"
+description = "SigmaOS integration component"
