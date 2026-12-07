@@ -3,3 +3,9 @@ name = "SigmaOS-tailscale"
 kind = "component"
 version = "0.1.0"
 description = "SigmaOS integration component"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-vpn-manager"
+date = "2026-12-07"
+note = "Thin scaffold/placeholder consolidated into SigmaOS-vpn-manager (working implementation); repo archived (reversible via unarchive)."
