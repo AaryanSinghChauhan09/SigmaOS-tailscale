@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tailscale-maintenance
-description: Maintain SigmaOS-tailscale (component): SigmaOS integration component
+description: "Maintain SigmaOS-tailscale (component): SigmaOS integration component"
 ---
 
 # SigmaOS-tailscale Maintenance & Parity Skill
