@@ -1,6 +1,6 @@
 # SigmaOS-tailscale
 
-SigmaOS integration component
+SigmaOS Tailscale CLI — thin front-end over the `SigmaOS-tailscale` library.
 
 ## Overview
 
