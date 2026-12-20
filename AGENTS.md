@@ -1,4 +1,4 @@
-# AGENTS.md — Component
+# AGENTS.md — SigmaOS-tailscale
 
 Machine-readable rules for AI agents working in this repository.
 
