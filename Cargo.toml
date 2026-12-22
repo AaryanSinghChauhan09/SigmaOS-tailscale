@@ -3,6 +3,6 @@ name = "SigmaOS-tailscale"
 version = "0.1.0"
 edition = "2024"
 license = "GPL-3.0-or-later"
-description = "SigmaOS tailscale component"
+description = "SigmaOS Tailscale CLI — thin front-end over the `SigmaOS-tailscale` library"
 
 [dependencies]
