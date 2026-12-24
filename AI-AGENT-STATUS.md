@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-tailscale
-- **Description:** SigmaOS Tailscale CLI — thin front-end over the `SigmaOS-tailscale` library
+- **Description:** Tailscale CLI — thin front-end over the `SigmaOS-tailscale` library
 - **Implementation:** Rust — 2 source file(s), ~308 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: expand stub docs/README.md with wiki pointer (2026-12-23)
-- **Working tree:** 2 uncommitted change(s)
+- **Last commit:** chore(manifest): backfill language field (2026-12-23)
+- **Working tree:** 4 uncommitted change(s)
 
 ## Connection status
 
